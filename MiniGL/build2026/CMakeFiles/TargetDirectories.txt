@@ -1,0 +1,9 @@
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/CMakeFiles/MiniGL.dir
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/CMakeFiles/GLAD.dir
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/CMakeFiles/TINYOBJ.dir
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/CMakeFiles/STB_IMAGE.dir
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/CMakeFiles/IMGUI.dir
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/CMakeFiles/ALL_BUILD.dir
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/CMakeFiles/ZERO_CHECK.dir
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-build/glm/CMakeFiles/glm.dir

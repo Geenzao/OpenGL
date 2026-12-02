@@ -1,0 +1,14 @@
+# Target labels
+ glm-populate
+# Source files and their labels
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/glm-populate
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/0f75169df014ab80325acd8ef7949a62/glm-populate.rule
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/2f6deac2f1f230445251c8ed8910461c/glm-populate-complete.rule
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/500f5e0f7489a83b6abab7e591311c6e/glm-populate-build.rule
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/500f5e0f7489a83b6abab7e591311c6e/glm-populate-configure.rule
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/500f5e0f7489a83b6abab7e591311c6e/glm-populate-download.rule
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/500f5e0f7489a83b6abab7e591311c6e/glm-populate-install.rule
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/500f5e0f7489a83b6abab7e591311c6e/glm-populate-mkdir.rule
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/500f5e0f7489a83b6abab7e591311c6e/glm-populate-patch.rule
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/500f5e0f7489a83b6abab7e591311c6e/glm-populate-test.rule
+C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-subbuild/CMakeFiles/500f5e0f7489a83b6abab7e591311c6e/glm-populate-update.rule

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\HP-579\Documents\dev\MiniGL\build2026\CMakeFiles\d796091c7f59c1652b1538a01de99cf1\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2B4D652D-2452-32EA-A624-411B08910BFA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

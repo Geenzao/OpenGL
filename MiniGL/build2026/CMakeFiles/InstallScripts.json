@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/HP-579/Documents/dev/MiniGL/build2026/cmake_install.cmake",
+		"C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-build/cmake_install.cmake",
+		"C:/Users/HP-579/Documents/dev/MiniGL/build2026/_deps/glm-build/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

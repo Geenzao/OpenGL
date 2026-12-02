@@ -1,0 +1,5 @@
+build/
+.vs/
+*.ilk
+*.pdb
+*.idb
