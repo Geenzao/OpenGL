@@ -1,8 +1,0 @@
-================================================================================
-Linker Errors
-Generated: 2026-11-10T09:11:04.330Z
-Total Errors: 1
-================================================================================
-
-[LNK4098] (MSVC)
-conflit entre la bibliothèque par défaut 'MSVCRT' et les autres bibliothèques ; utilisez /NODEFAULTLIB:library [C:\Users\HP-579\Documents\dev\build\MiniGL.vcxproj]
