@@ -1,0 +1,10 @@
+^C:\USERS\HP-579\DOCUMENTS\DEV\BUILD\CMAKEFILES\2C75BBBB6D53455B9469722A4F7D11E4\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/HP-579/Documents/dev/MiniGL -BC:/Users/HP-579/Documents/dev/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/HP-579/Documents/dev/build/MiniGL.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

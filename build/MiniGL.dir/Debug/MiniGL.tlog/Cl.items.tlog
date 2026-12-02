@@ -1,0 +1,13 @@
+C:\Users\HP-579\Documents\dev\MiniGL\src\AppFramebuffer.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\AppFramebuffer.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\AppSimple.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\AppSimple.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\App.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\App.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\Camera.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\Camera.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\GPU\Buffer.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\Buffer.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\GPU\Framebuffer.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\Framebuffer.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\GPU\Shader.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\Shader.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\GPU\Texture.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\Texture.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\GPU\VAO.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\VAO.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\Mesh.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\Mesh.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\Utils\FileUtils.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\FileUtils.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\MiniGL\Window.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\Window.obj
+C:\Users\HP-579\Documents\dev\MiniGL\src\main.cpp;C:\Users\HP-579\Documents\dev\build\MiniGL.dir\Debug\main.obj

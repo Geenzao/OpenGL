@@ -1,0 +1,10 @@
+^C:\USERS\HP-579\DOCUMENTS\DEV\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\58F9F0F99AEABD3CE95BCA4D352ED280\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/HP-579/Documents/dev/build/_deps/glm-subbuild -BC:/Users/HP-579/Documents/dev/build/_deps/glm-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/HP-579/Documents/dev/build/_deps/glm-subbuild/glm-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
